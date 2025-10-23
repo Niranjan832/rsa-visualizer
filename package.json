@@ -1,0 +1,13 @@
+{
+  "name": "crypto-visualizer",
+  "version": "1.0.0",
+  "scripts": {
+    "start:server": "node be/server.js",
+    "start:client": "cd fe && npm start",
+    "setup": "cd fe && npm install && cd ../be && npm install",
+    "start": "concurrently \"npm run start:server\" \"npm run start:client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
